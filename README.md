@@ -1,3 +1,3 @@
 # git-github-demo
 <br>
-Author- Ankit Pandey
+Author- Ankit Kumar Pandey
